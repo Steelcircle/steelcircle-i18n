@@ -1,0 +1,145 @@
+{
+  "de": {
+    "headline": "Willkommen bei Steelcircle",
+    "subline": "Ihr Partner für hochwertigen Stahlhandel und internationale Netzwerke",
+    "cta_contact": "Kontakt aufnehmen",
+    "cta_learn_more": "Mehr erfahren",
+    "menu_home": "Start",
+    "menu_about": "Über uns",
+    "menu_products": "Produkte",
+    "menu_contact": "Kontakt",
+    "section_about_title": "Über Steelcircle",
+    "section_about_text": "Steelcircle verbindet europäische Stahlwerke mit internationalen Kunden und schafft durch sein Netzwerk neue Chancen im globalen Stahlhandel.",
+    "section_products_title": "Unsere Produkte",
+    "section_products_text": "Coils, Spaltbänder und Bleche – wir liefern Qualitätsstahl in allen Spezifikationen.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Alle Rechte vorbehalten"
+  },
+
+  "en": {
+    "headline": "Welcome to Steelcircle",
+    "subline": "Your partner for premium steel trading and international networks",
+    "cta_contact": "Get in touch",
+    "cta_learn_more": "Learn more",
+    "menu_home": "Home",
+    "menu_about": "About us",
+    "menu_products": "Products",
+    "menu_contact": "Contact",
+    "section_about_title": "About Steelcircle",
+    "section_about_text": "Steelcircle connects European steel mills with international customers, creating new opportunities in global steel trading.",
+    "section_products_title": "Our Products",
+    "section_products_text": "Coils, slit coils, and sheets – we supply quality steel in all specifications.",
+    "footer_rights": "© 2025 Steelcircle GmbH – All rights reserved"
+  },
+
+  "ar": {
+    "headline": "مرحبًا بكم في ستيل سيركل",
+    "subline": "شريككم في تجارة الفولاذ عالية الجودة والشبكات الدولية",
+    "cta_contact": "اتصل بنا",
+    "cta_learn_more": "اعرف المزيد",
+    "menu_home": "الرئيسية",
+    "menu_about": "من نحن",
+    "menu_products": "المنتجات",
+    "menu_contact": "تواصل",
+    "section_about_title": "حول ستيل سيركل",
+    "section_about_text": "تربط ستيل سيركل مصانع الفولاذ الأوروبية بالعملاء الدوليين وتخلق فرصًا جديدة في تجارة الفولاذ العالمية.",
+    "section_products_title": "منتجاتنا",
+    "section_products_text": "ملفات، شرائح، وصفائح فولاذية – نوفر فولاذًا عالي الجودة بجميع المواصفات.",
+    "footer_rights": "© 2025 شركة ستيل سيركل – جميع الحقوق محفوظة"
+  },
+
+  "es": {
+    "headline": "Bienvenido a Steelcircle",
+    "subline": "Su socio para el comercio de acero de alta calidad y redes internacionales",
+    "cta_contact": "Contacto",
+    "cta_learn_more": "Saber más",
+    "menu_home": "Inicio",
+    "menu_about": "Sobre nosotros",
+    "menu_products": "Productos",
+    "menu_contact": "Contacto",
+    "section_about_title": "Sobre Steelcircle",
+    "section_about_text": "Steelcircle conecta acerías europeas con clientes internacionales, creando nuevas oportunidades en el comercio mundial del acero.",
+    "section_products_title": "Nuestros productos",
+    "section_products_text": "Bobinas, flejes y chapas – suministramos acero de calidad en todas las especificaciones.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Todos los derechos reservados"
+  },
+
+  "it": {
+    "headline": "Benvenuto in Steelcircle",
+    "subline": "Il tuo partner per il commercio dell'acciaio di qualità e le reti internazionali",
+    "cta_contact": "Contattaci",
+    "cta_learn_more": "Scopri di più",
+    "menu_home": "Home",
+    "menu_about": "Chi siamo",
+    "menu_products": "Prodotti",
+    "menu_contact": "Contatti",
+    "section_about_title": "Su Steelcircle",
+    "section_about_text": "Steelcircle collega gli stabilimenti siderurgici europei ai clienti internazionali, creando nuove opportunità nel commercio mondiale dell'acciaio.",
+    "section_products_title": "I nostri prodotti",
+    "section_products_text": "Coils, nastri e lamiere – forniamo acciaio di qualità in tutte le specifiche.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Tutti i diritti riservati"
+  },
+
+  "pl": {
+    "headline": "Witamy w Steelcircle",
+    "subline": "Twój partner w handlu stalą wysokiej jakości i sieciach międzynarodowych",
+    "cta_contact": "Skontaktuj się",
+    "cta_learn_more": "Dowiedz się więcej",
+    "menu_home": "Start",
+    "menu_about": "O nas",
+    "menu_products": "Produkty",
+    "menu_contact": "Kontakt",
+    "section_about_title": "O Steelcircle",
+    "section_about_text": "Steelcircle łączy europejskie huty stali z międzynarodowymi klientami, tworząc nowe możliwości w światowym handlu stalą.",
+    "section_products_title": "Nasze produkty",
+    "section_products_text": "Zwoje, taśmy i blachy – dostarczamy stal wysokiej jakości we wszystkich specyfikacjach.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Wszelkie prawa zastrzeżone"
+  },
+
+  "cs": {
+    "headline": "Vítejte ve Steelcircle",
+    "subline": "Váš partner pro obchod s kvalitní ocelí a mezinárodní sítě",
+    "cta_contact": "Kontakt",
+    "cta_learn_more": "Více informací",
+    "menu_home": "Domů",
+    "menu_about": "O nás",
+    "menu_products": "Produkty",
+    "menu_contact": "Kontakt",
+    "section_about_title": "O Steelcircle",
+    "section_about_text": "Steelcircle spojuje evropské ocelárny s mezinárodními zákazníky a vytváří nové příležitosti v globálním obchodu s ocelí.",
+    "section_products_title": "Naše produkty",
+    "section_products_text": "Cívky, pásy a plechy – dodáváme kvalitní ocel ve všech specifikacích.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Všechna práva vyhrazena"
+  },
+
+  "sk": {
+    "headline": "Vitajte v Steelcircle",
+    "subline": "Váš partner pre obchod s kvalitnou oceľou a medzinárodné siete",
+    "cta_contact": "Kontaktovať nás",
+    "cta_learn_more": "Zistiť viac",
+    "menu_home": "Domov",
+    "menu_about": "O nás",
+    "menu_products": "Produkty",
+    "menu_contact": "Kontakt",
+    "section_about_title": "O Steelcircle",
+    "section_about_text": "Steelcircle spája európske oceliarne s medzinárodnými zákazníkmi a vytvára nové príležitosti v globálnom obchode s oceľou.",
+    "section_products_title": "Naše produkty",
+    "section_products_text": "Zvitky, pásy a plechy – dodávame kvalitnú oceľ vo všetkých špecifikáciách.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Všetky práva vyhradené"
+  },
+
+  "fr": {
+    "headline": "Bienvenue chez Steelcircle",
+    "subline": "Votre partenaire pour le commerce de l’acier de qualité et les réseaux internationaux",
+    "cta_contact": "Nous contacter",
+    "cta_learn_more": "En savoir plus",
+    "menu_home": "Accueil",
+    "menu_about": "À propos",
+    "menu_products": "Produits",
+    "menu_contact": "Contact",
+    "section_about_title": "À propos de Steelcircle",
+    "section_about_text": "Steelcircle relie les aciéries européennes aux clients internationaux et crée de nouvelles opportunités dans le commerce mondial de l’acier.",
+    "section_products_title": "Nos produits",
+    "section_products_text": "Bobines, bandes et tôles – nous fournissons de l’acier de qualité selon toutes les spécifications.",
+    "footer_rights": "© 2025 Steelcircle GmbH – Tous droits réservés"
+  }
+}
